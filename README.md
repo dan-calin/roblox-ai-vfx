@@ -4,7 +4,7 @@ A free skill that teaches AI coding assistants to make visual effects in Roblox 
 effects, slashes, explosions, lightning, ice, auras), and to look at them before they say "done".
 Tested with Claude.
 
-New to this? Start with the guide: [How to make Roblox VFX with AI](docs/how-to-make-roblox-vfx-with-ai.md).
+New to this? Start with the guide: [How to make Roblox VFX with AI](https://dan-calin.github.io/roblox-ai-vfx/).
 
 ![Roblox VFX made with the free kit: slash, explosion, lightning, ice, aura and ground slam](docs/images/six-effects.jpg)
 
@@ -59,8 +59,8 @@ aura:stop()
 
 ## Guide
 
-[How to make Roblox VFX with AI](docs/how-to-make-roblox-vfx-with-ai.md): the whole way, with
-pictures of what went wrong first.
+[How to make Roblox VFX with AI](https://dan-calin.github.io/roblox-ai-vfx/): the whole way, with
+pictures of what went wrong first. The same text is [here in the repository](docs/how-to-make-roblox-vfx-with-ai.md).
 
 ## Who makes this
 
