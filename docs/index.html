@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Six Roblox effects made with the free kit">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to make Roblox VFX with AI", "description": "Make Roblox VFX with Claude or another AI assistant: connect it to Studio, ask for layers, and let it check its own effects in screenshots. With a free kit.", "image": "https://dan-calin.github.io/roblox-ai-vfx/images/share.jpg", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "en", "mainEntityOfPage": "https://dan-calin.github.io/roblox-ai-vfx/", "author": {"@type": "Organization", "name": "Paintlight VFX", "url": "https://create.roblox.com/store/asset/105821079799307"}, "publisher": {"@type": "Organization", "name": "Paintlight VFX", "url": "https://create.roblox.com/store/asset/105821079799307"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to make Roblox VFX with AI", "description": "Make Roblox VFX with Claude or another AI assistant: connect it to Studio, ask for layers, and let it check its own effects in screenshots. With a free kit.", "image": "https://dan-calin.github.io/roblox-ai-vfx/images/share.jpg", "datePublished": "2026-12-23", "dateModified": "2026-12-24", "inLanguage": "en", "mainEntityOfPage": "https://dan-calin.github.io/roblox-ai-vfx/", "author": {"@type": "Organization", "name": "Paintlight VFX", "url": "https://create.roblox.com/store/asset/105821079799307"}, "publisher": {"@type": "Organization", "name": "Paintlight VFX", "url": "https://create.roblox.com/store/asset/105821079799307"}}</script>
 <style>
 :root{color-scheme:dark;--bg:#06090d;--line:#222a33;--text:#e9e6df;--soft:#a3abb5;--fire:#ffa04a;--panel:#0e141b}
 *{box-sizing:border-box}
@@ -36,6 +36,15 @@ h1{font-size:clamp(2.4rem,7.2vw,4.75rem);line-height:1.02;letter-spacing:-.035em
 .lead{max-width:42rem;margin:0;font-size:1.2rem;color:#cfd2d4}
 .go{display:inline-block;margin-top:1.75rem;padding:.7rem 1.25rem;background:var(--fire);color:#1a0f04;font-weight:650;text-decoration:none;border-radius:.4rem}
 .go:hover{background:#ffb977;color:#1a0f04}
+.go+.go{margin-left:.75rem}
+.quiet,.quiet:hover{background:none;color:var(--text);box-shadow:inset 0 0 0 1px #3a4550}
+.quiet:hover{box-shadow:inset 0 0 0 1px var(--fire)}
+main>.offer{max-width:none;margin:2.75rem 0;padding:clamp(1.25rem,3vw,2rem);background:var(--panel);border:1px solid var(--line);border-radius:.6rem}
+.offer h3{font-size:clamp(1.4rem,3vw,1.75rem);line-height:1.2;letter-spacing:-.015em;margin:0 0 .75rem;text-wrap:balance}
+.offer p{margin:0;max-width:42rem}
+.offer .go{margin-top:1.25rem}
+.offer figure{margin:1.75rem 0 0}
+@media (min-width:60rem){.offer{display:grid;grid-template-columns:minmax(0,21rem) minmax(0,1fr);gap:2rem;align-items:center}.offer figure{margin:0}}
 figure{margin:2.25rem 0}
 main>figure:first-child{margin-top:0}
 img{display:block;width:100%;height:auto;border-radius:.4rem}
@@ -76,7 +85,7 @@ hr{border:0;border-top:1px solid var(--line);margin:4rem 0 1.5rem}
 hr+p{color:var(--soft);font-size:1rem}
 footer{padding:0 0 4rem;color:var(--soft);font-size:1rem}
 footer p{margin:.4rem 0;max-width:42rem}
-@media (max-width:640px){body{font-size:1.0625rem}.lead{font-size:1.125rem}h2{margin-top:3.5rem}
+@media (max-width:640px){body{font-size:1.0625rem}.go{display:block;text-align:center}.go+.go{margin:.75rem 0 0}.lead{font-size:1.125rem}h2{margin-top:3.5rem}
 tr{display:grid;grid-template-columns:auto 1fr;column-gap:.8rem;padding:.75rem 0;border-bottom:1px solid var(--line)}
 thead{display:none}th,td{border:0;padding:0}.time{grid-column:1/-1;width:auto;margin-top:.45rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -86,11 +95,18 @@ thead{display:none}th,td{border:0;padding:0}.time{grid-column:1/-1;width:auto;ma
 <header>
 <h1>How to make Roblox VFX with AI</h1>
 <p class="lead">Can AI make good VFX for a Roblox game? Yes, if it can see what it made. AI assistants write Roblox scripts well. Their visual effects are often weaker, for a simple reason: an effect is something you look at, and the assistant never looked. This guide shows how to change that, step by step. You need Roblox Studio and an assistant that can run code in it. We used Claude. Nothing has to be uploaded.</p>
-<a class="go" href="https://github.com/dan-calin/roblox-ai-vfx">Get the free skill on GitHub</a>
+<a class="go" href="https://create.roblox.com/store/asset/105821079799307">Paintlight VFX: 103 effects</a>
+<a class="go quiet" href="https://github.com/dan-calin/roblox-ai-vfx">Get the free skill</a>
 </header>
 <main>
 <figure><picture><source media="(max-width: 640px)" srcset="images/six-effects-phone.jpg" width="1244" height="1241"><img src="images/six-effects.jpg" width="1868" height="826" alt="Roblox VFX made with AI: slash, explosion, lightning, ice, aura and ground slam" fetchpriority="high"></picture></figure>
 <p>These six use only textures and parts that come with Roblox. They are in the <a href="https://github.com/dan-calin/roblox-ai-vfx">free skill</a> that goes with this guide.</p>
+<aside class="offer"><div>
+<h3>Want finished effects instead?</h3>
+<p><a href="https://create.roblox.com/store/asset/105821079799307">Paintlight VFX</a> is our paid Roblox Studio plugin (4.99 USD): 103 finished effects in low poly, stylized and realistic, almost 600 parts to build your own, and an editor to change them. Your AI assistant can use it too.</p>
+<p><a class="go" href="https://create.roblox.com/store/asset/105821079799307">See it on the Creator Store</a></p></div><div>
+<figure><picture><source media="(max-width: 640px)" srcset="images/paintlight-library-phone.jpg" width="1136" height="1283"><img src="images/paintlight-library.jpg" width="1280" height="720" alt="Effects from the paid Paintlight VFX plugin: lightning, ice, explosions, slashes, portals and more" loading="lazy"></picture><figcaption>Effects of the paid plugin, not of the free kit.</figcaption></figure>
+</div></aside>
 <nav aria-label="Steps"><p>The six steps</p><ol><li><a href="#connect-claude-or-another-ai-to-roblox-studio">Connect Claude or another AI to Roblox Studio</a></li><li><a href="#ask-for-layers-not-for-an-explosion">Ask for layers, not for "an explosion"</a></li><li><a href="#use-the-particle-textures-that-come-with-roblox">Use the particle textures that come with Roblox</a></li><li><a href="#make-it-look-at-its-own-work">Make it look at its own work</a></li><li><a href="#play-the-effect-on-the-client">Play the effect on the client</a></li><li><a href="#keep-roblox-particle-effects-light-enough-for-phones">Keep Roblox particle effects light enough for phones</a></li></ol></nav>
 <h2 id="connect-claude-or-another-ai-to-roblox-studio"><span class="n">1</span> Connect Claude or another AI to Roblox Studio</h2>
 <p>Roblox Studio has a built-in MCP server. MCP is the way an assistant uses other programs. In Studio open <strong>Assistant</strong>, then <strong>... &gt; Manage MCP Servers</strong>, and turn on <strong>Enable Studio as MCP server</strong>. Under <strong>Assistant Settings &gt; MCP Servers</strong> there is a <strong>Quick connect</strong> list. It supports Claude Code, Claude Desktop, Codex CLI, Cursor, Gemini CLI, Visual Studio Code and Antigravity. Restart the assistant afterwards. The <a href="https://create.roblox.com/docs/studio/mcp">Roblox guide</a> has the details.</p>
@@ -133,8 +149,7 @@ end)</code></pre></div>
 <h2 id="keep-roblox-particle-effects-light-enough-for-phones"><span class="n">6</span> Keep Roblox particle effects light enough for phones</h2>
 <p>Roblox stops one emitter at 400 particles per second on a computer and at 100 on a phone (<a href="https://create.roblox.com/docs/effects/particle-emitters">documentation</a>). Large transparent pictures on top of each other cost more than many small sparks. Bursts with <code>Emit()</code> are easier to plan than streams, and one clear effect at a time looks better than four.</p>
 <h2 id="when-building-from-scratch-is-not-enough">When building from scratch is not enough</h2>
-<p>Seven recipes and five textures go a long way, but they are not a library. If you want finished effects, we make <a href="https://create.roblox.com/store/asset/105821079799307">Paintlight VFX</a>, a paid Studio plugin (4.99 USD): 103 effects in low poly, stylized and realistic, with their own textures and 3D models, and an editor to change them. It contains no AI, but it has a script API, so your assistant can search it, tune an effect and save it for your game. The free skill uses it when it is there and works without it when it is not.</p>
-<figure><img src="images/paintlight-library.jpg" width="1280" height="720" alt="Effects from the Paintlight library" loading="lazy"><figcaption>This picture shows effects of the paid plugin, not of the free kit.</figcaption></figure>
+<p>Seven recipes and five textures go a long way, but they are not a library. Our plugin <a href="https://create.roblox.com/store/asset/105821079799307">Paintlight VFX</a> (paid, 4.99 USD) has 103 effects with their own textures and 3D models. It contains no AI, but it has a script API, so your assistant can search it, tune an effect and save it for your game. The free skill uses it when it is there and works without it when it is not.</p>
 <h2 id="questions">Questions</h2>
 <h3>Can AI make Roblox VFX without uploading anything?</h3>
 <p>Yes. The effects in the first picture use only textures, parts and lights that come with Roblox.</p>

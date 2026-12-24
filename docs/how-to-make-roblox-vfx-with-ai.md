@@ -11,6 +11,21 @@ has to be uploaded.
 These six use only textures and parts that come with Roblox. They are in the
 [free skill](../README.md) that goes with this guide.
 
+<!-- offer -->
+
+**Want finished effects instead?** [Paintlight VFX](https://create.roblox.com/store/asset/105821079799307)
+is our paid Roblox Studio plugin (4.99 USD): 103 finished effects in low poly, stylized and
+realistic, almost 600 parts to build your own, and an editor to change them. Your AI assistant can
+use it too.
+
+[See it on the Creator Store](https://create.roblox.com/store/asset/105821079799307)
+
+![Effects from the paid Paintlight VFX plugin: lightning, ice, explosions, slashes, portals and more](images/paintlight-library.jpg)
+
+*Effects of the paid plugin, not of the free kit.*
+
+<!-- /offer -->
+
 ## 1. Connect Claude or another AI to Roblox Studio
 
 Roblox Studio has a built-in MCP server. MCP is the way an assistant uses other programs. In
@@ -132,16 +147,11 @@ plan than streams, and one clear effect at a time looks better than four.
 
 ## When building from scratch is not enough
 
-Seven recipes and five textures go a long way, but they are not a library. If you want finished
-effects, we make [Paintlight VFX](https://create.roblox.com/store/asset/105821079799307), a paid
-Studio plugin (4.99 USD): 103 effects in low poly, stylized and realistic, with their own textures
-and 3D models, and an editor to change them. It contains no AI, but it has a script API, so your
+Seven recipes and five textures go a long way, but they are not a library. Our plugin
+[Paintlight VFX](https://create.roblox.com/store/asset/105821079799307) (paid, 4.99 USD) has 103
+effects with their own textures and 3D models. It contains no AI, but it has a script API, so your
 assistant can search it, tune an effect and save it for your game. The skill in this repository
 uses it when it is there and works without it when it is not.
-
-![Effects from the Paintlight library](images/paintlight-library.jpg)
-
-*This picture shows effects of the paid plugin, not of the free kit.*
 
 ## Questions
 
