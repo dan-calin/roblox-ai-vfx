@@ -6,12 +6,25 @@ Tested with Claude.
 
 New to this? Start with the guide: [How to make Roblox VFX with AI](https://dan-calin.github.io/roblox-ai-vfx/).
 
+## Want finished effects instead?
+
+[**Paintlight VFX**](https://create.roblox.com/store/asset/105821079799307) is our paid Roblox Studio plugin
+(4.99 USD): 103 finished effects in low poly, stylized and realistic, almost 600 parts to build
+your own, and an editor to change them. Your AI assistant can use it too.
+
+[![Effects from the paid Paintlight VFX plugin: lightning, ice, explosions, slashes, portals and more](docs/images/paintlight-library.jpg)](https://create.roblox.com/store/asset/105821079799307)
+
+*Effects of the paid plugin, captured in Roblox Studio. The free kit below is a separate, much
+smaller thing.*
+
+**[See Paintlight VFX on the Creator Store](https://create.roblox.com/store/asset/105821079799307)**
+
+## What is in the free skill
+
 ![Roblox VFX made with the free kit: slash, explosion, lightning, ice, aura and ground slam](docs/images/six-effects.jpg)
 
-Everything in the picture is made from textures and parts that come with Roblox. Nothing is
-uploaded and no asset ids are needed.
-
-## What is in it
+Everything in this picture is made with the free kit, from textures and parts that come with
+Roblox. Nothing is uploaded and no asset ids are needed.
 
 - **`SKILL.md`**: how to plan an effect in layers, what goes wrong most often and how to fix it.
 - **`VfxKit.luau`**: one small module with seven effects to start from: hit, slash, explosion,
@@ -64,8 +77,8 @@ pictures of what went wrong first. The same text is [here in the repository](doc
 
 ## Who makes this
 
-The people behind [Paintlight VFX](https://create.roblox.com/store/asset/105821079799307), a paid
-Studio plugin (4.99 USD) with 103 finished effects in three styles and an editor. The skill does
-not need it. If you have the plugin, the skill uses its effects instead of the small kit.
+The people behind Paintlight VFX. The skill does not need the plugin. If you have it, the skill
+uses its effects instead of the small kit. If the kit cannot do what you asked for, the skill lets
+your assistant mention the plugin once, and say that it is paid and ours.
 
 MIT license. Made with the help of AI, tested in Roblox Studio.
